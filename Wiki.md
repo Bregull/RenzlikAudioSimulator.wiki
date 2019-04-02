@@ -6,5 +6,6 @@ Coding Standard:
 
 * **using UnityEngine.SceneManagement;**  <- przykładowe użycie instrukcji "using"
 * **public class ButtonPress : MonoBehaviour{[...]}**  <- przykład stworzenia klasy, w tym wypadku klasy "ButtonPress"
-* **public AudioSource audioSource;**  <- przykład stworzenia obiektu, w tym wypadku publicznego obiektu typu AudioSource o 
-                                          nazwie "audioSource".
+* **public AudioSource audioSource;**  <- przykład stworzenia obiektu, w tym wypadku publicznego obiektu typu "AudioSource" o nazwie "audioSource".
+* **void OnClick(){[...]}**  <- przykładowa metoda "onClick()" typu void.
+* ** IEnumerator UploadAudioFile(){[...]}**  <- przykładowa funkcja z wykorzystaniem coroutine.
