@@ -1,5 +1,10 @@
 Witamy w RenzlikAudioSimulator wiki. W tym miejscu pokrótce przedstawiony zostanie kod aplikacji, wraz z przedstawieniem Coding Standardu używanego w trakcie pisania.
 
+
 Coding Standard:
 
- * **using UnityEngine.SeneManagement;** <- przykładowe użycie instrukcji "using"
+
+* **using UnityEngine.SceneManagement;**  <- przykładowe użycie instrukcji "using"
+* **public class ButtonPress : MonoBehaviour{[...]}**  <- przykład stworzenia klasy, w tym wypadku klasy "ButtonPress"
+* **public AudioSource audioSource;**  <- przykład stworzenia obiektu, w tym wypadku publicznego obiektu typu AudioSource o 
+                                          nazwie "audioSource".
